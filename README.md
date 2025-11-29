@@ -2,6 +2,11 @@
 
 A modern, full-stack web application for reporting and managing safety incidents with real-time updates, dark mode, PWA support, and comprehensive admin dashboard.
 
+## 🌐 Live Demo
+
+- **Frontend**: https://vercel.com/lethokuhle-mthethwas-projects/power-hacks-2025/7F937i9FYGs5YXfL9KjwA6PFrZ1R
+- **Backend API**: https://powerhacks-2025.onrender.com
+
 ## 🚀 Features
 
 - **User Authentication**: Secure JWT-based authentication with role-based access control
